@@ -224,3 +224,39 @@ __marimo__/
 
 data/0021500436-tracking.csv
 /.idea/
+
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+label_tooling/0021500436_tracking.csv
+
+# Raw NBA tracking datasets
+label_tooling/*_tracking.csv
+
+
+# Exclude ALL CSV files throughout the repository
+*.csv
+*.CSV
